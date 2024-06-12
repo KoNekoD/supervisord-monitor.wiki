@@ -5,8 +5,10 @@ Screenshots:
 ![image](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/b069fda7-0a49-4c4a-8b22-50459eb2eebf)
 
 
-2. Login page
+2. Login page + Short version
 ![Screen Shot 2024-06-13 at 00 23 11](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/2bbb0380-4a54-45cb-a918-f20a53a77d02)
+![image](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/fe704fee-92a1-40c0-97ab-7c22ec51296e)
+
 
 3. Login page(with password input)
 ![Screen Shot 2024-06-13 at 00 23 20](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/f4fba062-8556-46a5-93d8-05e1735a87a9)
