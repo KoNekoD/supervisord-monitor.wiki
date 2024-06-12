@@ -1,1 +1,26 @@
-1
+Screenshots:
+
+1.
+![Screen Shot 2024-06-03 at 21 28 09](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/d1874382-9949-43de-a5d7-b5c384e9af2e)
+
+2.
+![Screen Shot 2024-06-13 at 00 23 11](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/2bbb0380-4a54-45cb-a918-f20a53a77d02)
+
+3.
+![Screen Shot 2024-06-13 at 00 23 20](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/f4fba062-8556-46a5-93d8-05e1735a87a9)
+
+4.
+![Screen Shot 2024-06-13 at 00 41 37](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/db972d93-eaeb-4c36-a958-b73e4e1d4b68)
+
+5.
+![Screen Shot 2024-06-13 at 00 43 59](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/9a72a3c2-ca27-4490-a6cc-25e5eedc3c73)
+
+6.
+![Screen Shot 2024-06-13 at 00 45 11](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/0db8e4b3-6efc-4117-a2a2-bfd4bc9db4b7)
+
+7.
+![Screen Shot 2024-06-13 at 00 45 27](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/d76eef95-e827-47a8-a9ca-209707485228)
+
+8.
+![Screen Shot 2024-06-13 at 00 45 31](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/f4dd6088-6912-4f2f-a628-3df8e8f1f642)
+
