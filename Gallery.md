@@ -1,7 +1,9 @@
 Screenshots:
 
-1. Multiple servers demo display 
+1. Multiple servers demo display + Short version
 ![Screen Shot 2024-06-03 at 21 28 09](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/d1874382-9949-43de-a5d7-b5c384e9af2e)
+![image](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/b069fda7-0a49-4c4a-8b22-50459eb2eebf)
+
 
 2. Login page
 ![Screen Shot 2024-06-13 at 00 23 11](https://github.com/KoNekoD/supervisord-monitor/assets/108808201/2bbb0380-4a54-45cb-a918-f20a53a77d02)
